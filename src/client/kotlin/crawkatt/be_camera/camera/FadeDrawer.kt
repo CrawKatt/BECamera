@@ -1,8 +1,6 @@
-package nakern.be_camera.camera
+package crawkatt.be_camera.camera
 
 import com.mojang.blaze3d.systems.RenderSystem
-import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback
-import net.minecraft.client.MinecraftClient
 import net.minecraft.client.gui.DrawContext
 import net.minecraft.client.render.BufferRenderer
 import net.minecraft.client.render.GameRenderer

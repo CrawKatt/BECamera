@@ -1,4 +1,4 @@
-package nakern.be_camera.utils
+package crawkatt.be_camera.utils
 
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents
 

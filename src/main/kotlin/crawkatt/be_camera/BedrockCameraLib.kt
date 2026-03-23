@@ -1,4 +1,4 @@
-package nakern.be_camera
+package crawkatt.be_camera
 
 import net.fabricmc.api.ModInitializer
 import org.slf4j.LoggerFactory

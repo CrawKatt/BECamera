@@ -1,14 +1,6 @@
-package nakern.be_camera
+package crawkatt.be_camera
 
-import nakern.be_camera.camera.*
-import nakern.be_camera.easings.Easings
-import nakern.be_camera.utils.ClientTimer
 import net.fabricmc.api.ClientModInitializer
-import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents
-import net.minecraft.client.option.KeyBinding
-import net.minecraft.util.Colors
-import net.minecraft.util.math.Vec3d
-import org.lwjgl.glfw.GLFW
 
 object BedrockCameraLibClient : ClientModInitializer {
 	override fun onInitializeClient() {

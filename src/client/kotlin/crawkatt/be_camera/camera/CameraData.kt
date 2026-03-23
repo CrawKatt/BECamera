@@ -1,4 +1,4 @@
-package nakern.be_camera.camera
+package crawkatt.be_camera.camera
 
 import net.minecraft.util.math.Vec3d
 

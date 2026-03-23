@@ -1,4 +1,4 @@
-package nakern.be_camera.easings
+package crawkatt.be_camera.easings
 
 import kotlin.math.*
 

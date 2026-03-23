@@ -1,6 +1,6 @@
 {
   "required": true,
-  "package": "nakern.be_camera.mixin.client",
+  "package": "crawkatt.be_camera.mixin.client",
   "compatibilityLevel": "JAVA_21",
   "client": [
     "CameraMixin",

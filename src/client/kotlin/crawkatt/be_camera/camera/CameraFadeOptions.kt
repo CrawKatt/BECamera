@@ -1,4 +1,4 @@
-package nakern.be_camera.camera
+package crawkatt.be_camera.camera
 
 /**
  * Describes Camera's fade: its color, fade in, hold, and fade out times measured in milliseconds.

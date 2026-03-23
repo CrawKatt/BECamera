@@ -1,13 +1,13 @@
-package nakern.be_camera.camera
+package crawkatt.be_camera.camera
 
-import nakern.be_camera.easings.EasingFn
+import crawkatt.be_camera.easings.EasingFn
 
 /**
  * Easing options of the Camera.
  */
 data class EaseOptions(
     /**
-     * The function used to ease. There are a bunch of pre-built easing functions in [nakern.be_camera.easings.Easings]
+     * The function used to ease. There are a bunch of pre-built easing functions in [crawkatt.be_camera.easings.Easings]
      */
     val easing: EasingFn,
     /**

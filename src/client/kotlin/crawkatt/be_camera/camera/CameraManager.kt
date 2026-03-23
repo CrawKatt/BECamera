@@ -1,4 +1,4 @@
-package nakern.be_camera.camera
+package crawkatt.be_camera.camera
 
 import kotlinx.datetime.Clock
 import net.minecraft.client.MinecraftClient

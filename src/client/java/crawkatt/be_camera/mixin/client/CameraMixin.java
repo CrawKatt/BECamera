@@ -1,6 +1,6 @@
-package nakern.be_camera.mixin.client;
+package crawkatt.be_camera.mixin.client;
 
-import nakern.be_camera.camera.CameraManager;
+import crawkatt.be_camera.camera.CameraManager;
 import net.minecraft.client.render.Camera;
 import net.minecraft.util.math.Vec3d;
 import org.joml.Quaternionf;
