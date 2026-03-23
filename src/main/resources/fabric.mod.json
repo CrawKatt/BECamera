@@ -17,13 +17,13 @@
 	"entrypoints": {
 		"main": [
 			{
-				"value": "nakern.be_camera.BedrockCameraLib",
+				"value": "crawkatt.be_camera.BedrockCameraLib",
 				"adapter": "kotlin"
 			}
 		],
 		"client": [
 			{
-				"value": "nakern.be_camera.BedrockCameraLibClient",
+				"value": "crawkatt.be_camera.BedrockCameraLibClient",
 				"adapter": "kotlin"
 			}
 		]
