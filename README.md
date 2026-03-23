@@ -1,5 +1,7 @@
 # NaKeR's Bedrock Camera Lib is a library for Minecraft Java (Fabric), which replicates Minecraft Bedrock's Script API Camera APIs
 
+> Forked from [NaKeRNarolino/BECamera](https://github.com/NaKeRNarolino/BECamera) (CC0-1.0).
+
 ## This mod is a *library*. It does not add/do anything on it's own.
 
 This library adds similar camera APIs to the ones in bedrock!

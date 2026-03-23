@@ -70,28 +70,28 @@ object FadeDrawer {
 //        )
 
         val tess = Tessellator.getInstance();
-        val buf = tess.buffer;
+        val buf = tess.begin(VertexFormat.DrawMode.QUADS, VertexFormats.POSITION_COLOR);
 
-        buf.begin(VertexFormat.DrawMode.QUADS, VertexFormats.POSITION_COLOR);
+        //buf.begin(VertexFormat.DrawMode.QUADS, VertexFormats.POSITION_COLOR);
 
-        val x1 = 0.0;
+        val x1 = 0.0F;
 //        val x2 = MinecraftClient.getInstance().window.scaledWidth.toDouble();
-        val x2 = 100.0;
-        val y1 = 0.0;
+        val x2 = 100.0F;
+        val y1 = 0.0F;
 //        val y2 = MinecraftClient.getInstance().window.scaledHeight.toDouble();
-        val y2 = 100.0;
+        val y2 = 100.0F;
 
         buf
-            .vertex(x1, y1, 150.0)
+            .vertex(x1, y1, 150.0F)
             .color(color);
         buf
-            .vertex(x1, y2, 150.0)
+            .vertex(x1, y2, 150.0F)
             .color(color);
         buf
-            .vertex(x2, y2, 150.0)
+            .vertex(x2, y2, 150.0F)
             .color(color);
         buf
-            .vertex(x2, y1, 150.0)
+            .vertex(x2, y1, 150.0F)
             .color(color);
 
 
